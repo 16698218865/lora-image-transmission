@@ -1,0 +1,28 @@
+# Keil MDK 编译产物
+Output/
+Objects/
+Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.map
+*.htm
+*.lst
+*.lnp
+*.dep
+*.iex
+*.build.log
+
+# Keil 用户本地配置
+*.uvguix.*
+*.bak
+*.orig
+DebugConfig/
+EventRecorderStub.scvd
+JLinkLog.txt
+JLink.log
+
+# 其他
+*.tmp
+Thumbs.db

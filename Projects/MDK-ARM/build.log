@@ -1,0 +1,23 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Program Files\Keil_v5\ARM\ARMCC\Bin'
+Build target 'ATK-MC2640'
+compiling demo.c...
+..\..\User\demo.c(791): warning:  #870-D: invalid multibyte character sequence
+                      lcd_show_string(60, IMG_HEIGHT+50, 200, 16, 12, "检测到丢包，正在重�?...", RED);
+..\..\User\demo.c(874): warning:  #870-D: invalid multibyte character sequence
+                                  lcd_show_string(60, IMG_HEIGHT+50, 200, 16, 12, "检测到丢包，正在重�?...", RED);
+..\..\User\demo.c(1443): warning:  #870-D: invalid multibyte character sequence
+      lcd_show_string(60, 120, 200, 16, 16, "加载�?...", BLUE);
+..\..\User\demo.c(1496): warning:  #870-D: invalid multibyte character sequence
+      lcd_show_string(10, 10, 240, 16, 16, "初始�?...", RED);
+..\..\User\demo.c(1501): warning:  #870-D: invalid multibyte character sequence
+      lcd_show_string(10, 30, 240, 16, 12, "初始化SD�?...", RED);
+..\..\User\demo.c(1594): warning:  #870-D: invalid multibyte character sequence
+                  lcd_show_string(10, 30, 300, 16, 12, "REQ已发送，等待�?...", BLUE);
+..\..\User\demo.c(1261): warning:  #177-D: function "mode_slave"  was declared but never referenced
+  static void mode_slave(void)
+..\..\User\demo.c: 7 warnings, 0 errors
+linking...
+Program Size: Code=40520 RO-data=13120 RW-data=128 ZI-data=1075104  
+FromELF: creating hex file...
+"..\..\Output\atk_f103.axf" - 0 Error(s), 7 Warning(s).
+Build Time Elapsed:  00:00:03

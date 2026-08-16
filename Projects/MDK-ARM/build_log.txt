@@ -1,0 +1,67 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Program Files\Keil_v5\ARM\ARMCC\Bin'
+Build target 'ATK-MC2640'
+compiling demo.c...
+..\..\User\demo.c(46): error:  #36: the #if for this directive is missing
+  #endif /* MODE_JPEG */
+..\..\User\demo.c(95): error:  #36: the #if for this directive is missing
+  #endif
+..\..\User\demo.c(449): error:  #79: expected a type specifier
+      atk_mc2640_set_output_size(IMG_WIDTH, IMG_HEIGHT);
+..\..\User\demo.c(449): error:  #79: expected a type specifier
+      atk_mc2640_set_output_size(IMG_WIDTH, IMG_HEIGHT);
+..\..\User\demo.c(449): error:  #260-D: explicit type is missing ("int" assumed)
+      atk_mc2640_set_output_size(IMG_WIDTH, IMG_HEIGHT);
+..\..\User\demo.c(449): error:  #147: declaration is incompatible with "uint8_t atk_mc2640_set_output_size(uint16_t, uint16_t)"  (declared at line 222 of "..\..\Drivers\./BSP/ATK_MC2640/atk_mc2640.h")
+      atk_mc2640_set_output_size(IMG_WIDTH, IMG_HEIGHT);
+..\..\User\demo.c(450): error:  #260-D: explicit type is missing ("int" assumed)
+      atk_mc2640_set_output_format(ATK_MC2640_OUTPUT_FORMAT_JPEG);
+..\..\User\demo.c(450): error:  #92: identifier-list parameters may only be used in a function definition
+      atk_mc2640_set_output_format(ATK_MC2640_OUTPUT_FORMAT_JPEG);
+..\..\User\demo.c(450): error:  #147: declaration is incompatible with "uint8_t atk_mc2640_set_output_format(atk_mc2640_output_format_t)"  (declared at line 221 of "..\..\Drivers\./BSP/ATK_MC2640/atk_mc2640.h")
+      atk_mc2640_set_output_format(ATK_MC2640_OUTPUT_FORMAT_JPEG);
+..\..\User\demo.c(451): error:  #79: expected a type specifier
+      lcd_scan_dir(DFT_SCAN_DIR); lcd_clear(WHITE);
+..\..\User\demo.c(451): error:  #260-D: explicit type is missing ("int" assumed)
+      lcd_scan_dir(DFT_SCAN_DIR); lcd_clear(WHITE);
+..\..\User\demo.c(451): error:  #147: declaration is incompatible with "void lcd_scan_dir(uint8_t)"  (declared at line 216 of "..\..\Drivers\./BSP/lcd/lcd.h")
+      lcd_scan_dir(DFT_SCAN_DIR); lcd_clear(WHITE);
+..\..\User\demo.c(451): error:  #79: expected a type specifier
+      lcd_scan_dir(DFT_SCAN_DIR); lcd_clear(WHITE);
+..\..\User\demo.c(451): error:  #260-D: explicit type is missing ("int" assumed)
+      lcd_scan_dir(DFT_SCAN_DIR); lcd_clear(WHITE);
+..\..\User\demo.c(451): error:  #147: declaration is incompatible with "void lcd_clear(uint16_t)"  (declared at line 225 of "..\..\Drivers\./BSP/lcd/lcd.h")
+      lcd_scan_dir(DFT_SCAN_DIR); lcd_clear(WHITE);
+..\..\User\demo.c(452): error:  #79: expected a type specifier
+      lcd_show_string(60, IMG_HEIGHT/2-10, 200, 20, 16, "Capturing JPEG...", BLUE);
+..\..\User\demo.c(452): error:  #79: expected a type specifier
+      lcd_show_string(60, IMG_HEIGHT/2-10, 200, 20, 16, "Capturing JPEG...", BLUE);
+..\..\User\demo.c(452): error:  #79: expected a type specifier
+      lcd_show_string(60, IMG_HEIGHT/2-10, 200, 20, 16, "Capturing JPEG...", BLUE);
+..\..\User\demo.c(452): error:  #79: expected a type specifier
+      lcd_show_string(60, IMG_HEIGHT/2-10, 200, 20, 16, "Capturing JPEG...", BLUE);
+..\..\User\demo.c(452): error:  #79: expected a type specifier
+      lcd_show_string(60, IMG_HEIGHT/2-10, 200, 20, 16, "Capturing JPEG...", BLUE);
+..\..\User\demo.c(452): error:  #79: expected a type specifier
+      lcd_show_string(60, IMG_HEIGHT/2-10, 200, 20, 16, "Capturing JPEG...", BLUE);
+..\..\User\demo.c(452): error:  #79: expected a type specifier
+      lcd_show_string(60, IMG_HEIGHT/2-10, 200, 20, 16, "Capturing JPEG...", BLUE);
+..\..\User\demo.c(452): error:  #260-D: explicit type is missing ("int" assumed)
+      lcd_show_string(60, IMG_HEIGHT/2-10, 200, 20, 16, "Capturing JPEG...", BLUE);
+..\..\User\demo.c(452): error:  #147: declaration is incompatible with "void lcd_show_string(uint16_t, uint16_t, uint16_t, uint16_t, uint8_t, char *, uint16_t)"  (declared at line 239 of "..\..\Drivers\./BSP/lcd/lcd.h")
+      lcd_show_string(60, IMG_HEIGHT/2-10, 200, 20, 16, "Capturing JPEG...", BLUE);
+..\..\User\demo.c(454): error:  #79: expected a type specifier
+      delay_ms(500);
+..\..\User\demo.c(454): error:  #260-D: explicit type is missing ("int" assumed)
+      delay_ms(500);
+..\..\User\demo.c(454): error:  #147: declaration is incompatible with "void delay_ms(uint16_t)"  (declared at line 33 of "..\..\Drivers\./SYSTEM/delay/delay.h")
+      delay_ms(500);
+..\..\User\demo.c(456): error:  #77-D: this declaration has no storage class or type specifier
+      data_len = capture_jpeg(jpeg_buf, JPEG_BUF_SIZE);
+..\..\User\demo.c(456): error:  #20: identifier "capture_jpeg" is undefined
+      data_len = capture_jpeg(jpeg_buf, JPEG_BUF_SIZE);
+..\..\User\demo.c(456): error:  #59: function call is not allowed in a constant expression
+      data_len = capture_jpeg(jpeg_buf, JPEG_BUF_SIZE);
+..\..\User\demo.c: 0 warnings, 30 errors
+"..\..\Output\atk_f103.axf" - 30 Error(s), 0 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:02
