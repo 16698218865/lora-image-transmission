@@ -26,3 +26,6 @@ JLink.log
 # 其他
 *.tmp
 Thumbs.db
+
+# 个人文档，不入库
+答辩准备_问答.md
